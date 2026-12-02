@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">
+  <a href="https://mewsmedia.com.np/"><img src="https://img.shields.io/badge/Website-mewsmedia.com.np-0A66C2?style=flat&logo=googlechrome&logoColor=white" alt="Mews Media website"/></a>
   <a href="mailto:ramkeshgupta737@gmail.com"><img src="https://img.shields.io/badge/Email-ramkeshgupta737%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://orcid.org/0009-0005-9577-6219"><img src="https://img.shields.io/badge/ORCID-0009--0005--9577--6219-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID"/></a>
 </p>
@@ -59,4 +60,4 @@
 ### 🤝 Let's work together
 
 Open to freelance projects and collaborations — web apps, business software, WordPress sites and AI automation.
-📫 Reach me at **ramkeshgupta737@gmail.com**
+📫 Reach me at **ramkeshgupta737@gmail.com** · 🌐 Agency: **[Mews Media](https://mewsmedia.com.np/)**
